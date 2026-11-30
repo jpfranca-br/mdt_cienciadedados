@@ -1,5 +1,17 @@
 # PUC RIO - MDT - Ciência de Dados - Grupo 3
 
+## TL;DR
+
+- **O que é:** trabalho final de Ciência de Dados do MDT (PUC-Rio). Analisa a relação entre indicadores econômicos (GNI per capita, população) e o volume de visitantes por região e país de origem.
+- **Ver os resultados:** [gráficos interativos](https://mdt-cienciadedados.surge.sh/) e a [apresentação](https://bit.ly/mdt-ciencia_de_dados-grupo3).
+- **Rodar:**
+  ```bash
+  git clone https://github.com/jpfranca-br/mdt_cienciadedados.git && cd mdt_cienciadedados
+  python install_dependencies.py
+  python main.py
+  ```
+- **Saídas:** dados fundidos e relatórios em `result/`, gráficos PNG e HTML em `images/`.
+
 ## **Descrição do Projeto**
 Este projeto foi desenvolvido como parte do trabalho final para a disciplina "Ciência de Dados Para Transformação Digital" no curso de pós-graduação em Transformação Digital da PUC-Rio, orientado pelo Professor Dr. Dan Reznik. O objetivo é realizar uma análise de dados para entender a relação entre fatores econômicos e o volume de visitantes de diferentes regiões, usando técnicas de análise, transformação, enriquecimento e visualização de dados.
 
